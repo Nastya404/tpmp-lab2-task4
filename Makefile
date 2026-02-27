@@ -2,11 +2,12 @@
 # Author: Yarmolik Anastasia, group 11
 
 CC = gcc
-CFLAGS = -Wall -Isrc
+CFLAGS = -Wall -Iinclude
 
 SRC_DIR = src
 OBJ_DIR = obj
 BIN_DIR = bin
+INC_DIR = include
 
 SRCS = $(SRC_DIR)/main.c $(SRC_DIR)/software.c
 OBJS = $(OBJ_DIR)/main.o $(OBJ_DIR)/software.o
@@ -20,10 +21,10 @@ dirs:
 $(BIN): $(OBJS)
 	$(CC) $(CFLAGS) -o $@ $^
 
-$(OBJ_DIR)/main.o: $(SRC_DIR)/main.c
+$(OBJ_DIR)/main.o: $(SRC_DIR)/main.c $(INC_DIR)/software.h 
 	$(CC) $(CFLAGS) -c $< -o $@
 
-$(OBJ_DIR)/software.o: $(SRC_DIR)/software.c
+$(OBJ_DIR)/software.o: $(SRC_DIR)/software.c $(INC_DIR)/software.h
 	$(CC) $(CFLAGS) -c $< -o $@
 
 clean:
