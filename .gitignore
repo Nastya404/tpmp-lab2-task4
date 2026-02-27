@@ -1,0 +1,5 @@
+bin/
+obj/
+*.o
+task4
+data/output.txt
