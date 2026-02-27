@@ -1,0 +1,10 @@
+Photoshop;Adobe;2023;25.0;5;350.00
+Notepad++;Community;2022;8.5;0;0.00
+Windows11;Microsoft;2021;11.0;10;450.00
+VSCode;Microsoft;2023;1.85;0;0.00
+Office365;Microsoft;2023;16.0;5;299.99
+Kaspersky;Kaspersky;2023;21.0;1;150.00
+IntelliJ;JetBrains;2023;2023.3;4;250.00
+Sublime;SublimeHQ;2022;4.0;2;80.00
+AutoCAD;Autodesk;2023;2024;5;500.00
+WinRAR;RARLAB;2023;6.2;10;29.99
